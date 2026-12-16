@@ -13,7 +13,7 @@ of one household, published because there's no reason not to.
 - [raspi](https://github.com/eetu/raspi) / [mini](https://github.com/eetu/mini) — pyinfra IaC that builds the whole fleet from a blank OS image
 
 **Shared bones:** Rust (axum) backends, Svelte/React SPAs, one design language
-across the family, a house [eslint-config](https://github.com/eetu/eslint-config),
+across the family, a house [biome-config](https://github.com/eetu/biome-config),
 and [claude-skills](https://github.com/eetu/claude-skills) that teach the patterns
 to the robot.
 
